@@ -1,0 +1,6 @@
+{
+  "name": "Raka Pratama — Portofolio Pribadi",
+  "description": "Portofolio pribadi modern bertema gelap dengan animasi halus dan efek teks mengetik yang mulus, siap di-deploy ke Vercel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
